@@ -27,7 +27,7 @@ const CONFIG = {
     rule: "9,61,103",       // rgb des filets autour du sous-titre
   },
 
-  defaultOverlay: 0.95, // opacité par défaut si "overlay" absent dans articles.json
+  defaultOverlay: 0.55, // opacité par défaut si "overlay" absent dans articles.json
 
   image: {
     // Comment l'image de base occupe le cadre de sortie :
