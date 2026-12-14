@@ -34,8 +34,8 @@
 | Ven 27/11 | Question | Black Friday : tu fais une promo ? | black-friday-au-cameroun… (en ligne) |
 | Lun 30/11 | Question | Bonne semaine : ta priorité business ? (visuel « Bonne semaine à tous ») | — |
 | Mar 01/12 | Question | « Mes clients me trouvent surtout grâce à… » (texte seul) | — |
-| Mer 02/12 | Astuce express | Créer un site sur son téléphone | creer-un-site-web-sur-son-telephone |
-| Jeu 03/12 | à définir | | |
+| Mer 02/12 | Actu tech | Taxe télécoms 2 % → 5 % en 2027 (image « Encore une taxe ? ») | — (source Investir au Cameroun en commentaire) |
+| Jeu 03/12 | Astuce express | Utiliser l'IA pour son entreprise | utiliser-ia-pour-son-entreprise |
 | Ven 04/12 | Vrai ou faux | Site gratuit = suffisant ? | site-web-gratuit-quand-passer… (en ligne le 30/11) |
 | Sam 05/12 | à définir | | |
 | Dim 06/12 | à définir | | |
@@ -108,7 +108,7 @@ Premier commentaire (posté par la page) :
 
 Pas de premier commentaire : ce post n'a pas d'article lié.
 
-### Mer 02/12 — Astuce express
+### (à replacer) — Astuce express téléphone
 
 > Pas d'ordinateur ? Tu peux quand même créer ton site web. 📱
 >
