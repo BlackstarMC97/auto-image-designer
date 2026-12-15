@@ -1,1066 +1,226 @@
 [
   {
-    "slug": "odoo-cameroun-erp-pme",
-    "title": "Un seul outil pour gérer toute votre PME",
-    "subtitle": "Odoo : ventes, stock et compta centralisés",
-    "overlay": 0.8
-  },
-  {
-    "slug": "odoo-cameroon-erp-sme",
-    "title": "One tool to run your entire SME",
-    "subtitle": "Odoo: sales, stock and accounting in one place",
-    "overlay": 0.8
-  },
-  {
-    "slug": "refonte-site-web-cameroun",
-    "title": "Votre site mérite peut-être une refonte",
-    "subtitle": "Quand et pourquoi moderniser votre site web",
-    "overlay": 0.78
-  },
-  {
-    "slug": "website-redesign-cameroon",
-    "title": "Maybe your website needs a redesign",
-    "subtitle": "When and why to modernize your site",
-    "overlay": 0.78
-  },
-  {
-    "slug": "quest-ce-qu-un-site-web",
-    "title": "C'est quoi un site web, au juste ?",
-    "subtitle": "Définition simple et exemples concrets",
-    "overlay": 0.72
-  },
-  {
-    "slug": "what-is-a-website",
-    "title": "What is a website, exactly?",
-    "subtitle": "A simple definition with real examples",
-    "overlay": 0.72
-  },
-  {
-    "slug": "site-web-restaurant-cameroun",
-    "title": "Le site vitrine qu'il faut à votre restaurant",
-    "subtitle": "Menu, photos et contact : l'essentiel",
-    "overlay": 0.82
-  },
-  {
-    "slug": "restaurant-website-cameroon",
-    "title": "The showcase site your restaurant needs",
-    "subtitle": "Menu, photos and contact done right",
-    "overlay": 0.82
-  },
-  {
-    "slug": "site-web-hotel-cameroun",
-    "title": "Un site d'hôtel qui remplit vos chambres",
-    "subtitle": "Réservation en ligne et visibilité",
-    "overlay": 0.8
-  },
-  {
-    "slug": "hotel-website-cameroon",
-    "title": "A hotel site that fills your rooms",
-    "subtitle": "Online booking and real visibility",
-    "overlay": 0.8
-  },
-  {
-    "slug": "site-web-clinique-cameroun",
-    "title": "Le site web qui rassure vos patients",
-    "subtitle": "Rendez-vous, horaires et confiance en ligne",
-    "overlay": 0.8
-  },
-  {
-    "slug": "clinic-website-cameroon",
-    "title": "The website that reassures your patients",
-    "subtitle": "Appointments, hours and trust online",
-    "overlay": 0.8
-  },
-  {
-    "slug": "site-web-association-eglise-cameroun",
-    "title": "Donnez une vitrine en ligne à votre communauté",
-    "subtitle": "Événements, dons et contact au même endroit",
-    "overlay": 0.8
-  },
-  {
-    "slug": "church-association-website-cameroon",
-    "title": "Give your community an online home",
-    "subtitle": "Events, donations and contact in one place",
-    "overlay": 0.8
-  },
-  {
-    "slug": "site-web-ecole-cameroun",
-    "title": "Le site web dont votre école a besoin",
-    "subtitle": "Inscriptions et communication simplifiées",
-    "overlay": 0.8
-  },
-  {
-    "slug": "school-website-cameroon",
-    "title": "The website your school needs",
-    "subtitle": "Simpler enrollment and communication",
-    "overlay": 0.8
-  },
-  {
-    "slug": "comment-creer-un-site-web-au-cameroun",
-    "title": "Créer un site web au Cameroun, étape par étape",
-    "subtitle": "Du domaine à la mise en ligne, le guide complet",
-    "overlay": 0.75
-  },
-  {
-    "slug": "how-to-create-a-website-in-cameroon",
-    "title": "Build a website in Cameroon, step by step",
-    "subtitle": "The full guide from domain to launch",
-    "overlay": 0.75
-  },
-  {
-    "slug": "wordpress-ou-site-sur-mesure",
-    "title": "WordPress ou site sur mesure : lequel choisir ?",
-    "subtitle": "Le bon choix selon votre projet et budget",
-    "overlay": 0.78
-  },
-  {
-    "slug": "wordpress-or-custom-website",
-    "title": "WordPress or a custom-built site?",
-    "subtitle": "The right choice for your project and budget",
-    "overlay": 0.78
-  },
-  {
-    "slug": "site-web-gratuit-vs-agence",
-    "title": "Site gratuit : le vrai coût caché",
-    "subtitle": "Ce que 'gratuit' ne vous dit pas",
-    "overlay": 0.8
-  },
-  {
-    "slug": "free-website-vs-agency",
-    "title": "Free website: the real hidden cost",
-    "subtitle": "What 'free' doesn't tell you",
-    "overlay": 0.8
-  },
-  {
-    "slug": "agence-web-ou-freelance-cameroun",
-    "title": "Agence web ou freelance : que choisir ?",
-    "subtitle": "Avantages, risques et bon choix pour vous",
-    "overlay": 0.78
-  },
-  {
-    "slug": "web-agency-or-freelancer-cameroon",
-    "title": "Web agency or freelance developer?",
-    "subtitle": "Pros, risks and the right pick for you",
-    "overlay": 0.78
-  },
-  {
-    "slug": "creer-site-web-cameroun-depuis-europe",
-    "title": "Lancer votre activité au pays depuis l'Europe",
-    "subtitle": "Créer votre site à distance, sans stress",
-    "overlay": 0.8
-  },
-  {
-    "slug": "create-website-cameroon-from-europe",
-    "title": "Launch your business back home from Europe",
-    "subtitle": "Build your site remotely, stress-free",
-    "overlay": 0.8
-  },
-  {
-    "slug": "agence-web-diaspora-africaine-europe",
-    "title": "Une agence web pensée pour la diaspora",
-    "subtitle": "Votre projet géré depuis l'Europe et le pays",
-    "overlay": 0.8
-  },
-  {
-    "slug": "web-agency-african-diaspora-europe",
-    "title": "A web agency built for the diaspora",
-    "subtitle": "Your project handled across Europe and home",
-    "overlay": 0.8
-  },
-  {
-    "slug": "odoo-vs-wordpress-cameroun",
-    "title": "Odoo ou WordPress : quel outil pour quel besoin",
-    "subtitle": "Gérer son entreprise vs être visible en ligne",
-    "overlay": 0.78
-  },
-  {
-    "slug": "odoo-vs-wordpress-cameroon-en",
-    "title": "Odoo or WordPress: which for which need",
-    "subtitle": "Running your business vs being visible online",
-    "overlay": 0.78
-  },
-  {
-    "slug": "comment-apparaitre-sur-google-quand-on-est-une-entreprise-au-cameroun",
-    "title": "Comment apparaître sur Google au Cameroun",
-    "subtitle": "Le guide pour être trouvé par vos clients",
-    "overlay": 0.8
-  },
-  {
-    "slug": "how-to-appear-on-google-as-a-business-in-cameroon",
-    "title": "How to appear on Google in Cameroon",
-    "subtitle": "The guide to being found by your customers",
-    "overlay": 0.8
-  },
-  {
-    "slug": "rentree-2026-pourquoi-votre-ecole-a-besoin-dun-site-web",
-    "title": "Rentrée 2026 : votre école a besoin d'un site",
-    "subtitle": "Attirez et rassurez les parents dès maintenant",
-    "overlay": 0.8
-  },
-  {
-    "slug": "back-to-school-2026-why-your-school-needs-a-website",
-    "title": "Back to school 2026: your school needs a site",
-    "subtitle": "Attract and reassure parents right now",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-cabinet-davocats-au-cameroun",
-    "title": "Le site vitrine qu'il faut à votre cabinet",
-    "subtitle": "Crédibilité et confiance pour vos clients",
-    "overlay": 0.82
-  },
-  {
-    "slug": "building-a-law-firm-website-in-cameroon",
-    "title": "The showcase site your law firm needs",
-    "subtitle": "Credibility and trust for your clients",
-    "overlay": 0.82
-  },
-  {
-    "slug": "site-web-pour-agence-immobiliere-au-cameroun-le-guide",
-    "title": "Le site web qui vend vos biens immobiliers",
-    "subtitle": "Annonces, photos et contacts qualifiés",
-    "overlay": 0.8
-  },
-  {
-    "slug": "real-estate-agency-website-in-cameroon-the-guide",
-    "title": "The website that sells your properties",
-    "subtitle": "Listings, photos and qualified leads",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-pharmacie-au-cameroun",
-    "title": "Un site web pour votre pharmacie",
-    "subtitle": "Horaires, garde et visibilité locale",
-    "overlay": 0.8
-  },
-  {
-    "slug": "building-a-pharmacy-website-in-cameroon",
-    "title": "A website for your pharmacy",
-    "subtitle": "Hours, on-call info and local visibility",
-    "overlay": 0.8
-  },
-  {
-    "slug": "site-web-pour-auto-ecole-au-cameroun-le-guide",
-    "title": "Le site web qui remplit votre auto-école",
-    "subtitle": "Inscriptions et infos permis en ligne",
-    "overlay": 0.8
-  },
-  {
-    "slug": "driving-school-website-in-cameroon-the-guide",
-    "title": "The website that fills your driving school",
-    "subtitle": "Online sign-ups and licence info",
-    "overlay": 0.8
-  },
-  {
-    "slug": "comment-accepter-les-paiements-mtn-momo-et-orange-money-sur-son-site",
-    "title": "Accepter MoMo et Orange Money sur votre site",
-    "subtitle": "Encaissez vos clients en mobile money",
-    "overlay": 0.82
-  },
-  {
-    "slug": "how-to-accept-mtn-momo-and-orange-money-payments-on-your-website",
-    "title": "Accept MoMo and Orange Money on your site",
-    "subtitle": "Get paid by your customers in mobile money",
-    "overlay": 0.82
-  },
-  {
-    "slug": "comment-creer-une-adresse-email-professionnelle-au-cameroun",
-    "title": "Une adresse email pro à votre nom de domaine",
-    "subtitle": "nom@votreentreprise.cm, ça change tout",
-    "overlay": 0.78
-  },
-  {
-    "slug": "how-to-create-a-professional-email-address-in-cameroon",
-    "title": "A pro email on your own domain",
-    "subtitle": "name@yourbusiness.cm changes everything",
-    "overlay": 0.78
-  },
-  {
-    "slug": "creer-un-site-web-pour-salon-de-coiffure-et-institut-de-beaute",
-    "title": "Le site qui remplit votre salon de beauté",
-    "subtitle": "Galerie, prise de rendez-vous et visibilité",
-    "overlay": 0.82
-  },
-  {
-    "slug": "building-a-hair-salon-and-beauty-institute-website",
-    "title": "The site that fills your beauty salon",
-    "subtitle": "Gallery, online booking and visibility",
-    "overlay": 0.82
-  },
-  {
-    "slug": "site-web-pour-entreprise-de-btp-et-construction-au-cameroun",
-    "title": "Le site web qui décroche vos chantiers",
-    "subtitle": "Réalisations, devis et crédibilité en ligne",
-    "overlay": 0.82
-  },
-  {
-    "slug": "construction-company-website-in-cameroon-the-guide",
-    "title": "The website that wins you contracts",
-    "subtitle": "Portfolio, quotes and credibility online",
-    "overlay": 0.82
-  },
-  {
-    "slug": "acheter-un-nom-de-domaine-cm-le-guide-complet",
-    "title": "Acheter un nom de domaine .cm : le guide",
-    "subtitle": "Réservez votre adresse camerounaise",
-    "overlay": 0.78
-  },
-  {
-    "slug": "buying-a-cm-domain-name-the-complete-guide",
-    "title": "Buying a .cm domain name: the guide",
-    "subtitle": "Secure your Cameroonian web address",
-    "overlay": 0.78
-  },
-  {
-    "slug": "hebergement-web-au-cameroun-comment-bien-choisir",
-    "title": "Bien choisir son hébergement web au Cameroun",
-    "subtitle": "Uptime, vitesse et support qui comptent",
-    "overlay": 0.8
-  },
-  {
-    "slug": "web-hosting-in-cameroon-how-to-choose-well",
-    "title": "Choosing web hosting in Cameroon",
-    "subtitle": "Uptime, speed and support that matter",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-ong-ou-cooperative-au-cameroun",
-    "title": "Un site web pour votre ONG ou coopérative",
-    "subtitle": "Mission, projets et dons en ligne",
-    "overlay": 0.8
-  },
-  {
-    "slug": "building-a-website-for-an-ngo-or-cooperative-in-cameroon",
-    "title": "A website for your NGO or cooperative",
-    "subtitle": "Mission, projects and donations online",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-artiste-ou-musicien-camerounais",
-    "title": "Le site web qui fait briller votre art",
-    "subtitle": "Musique, agenda et fans au même endroit",
-    "overlay": 0.8
-  },
-  {
-    "slug": "building-a-website-for-a-cameroonian-artist-or-musician",
-    "title": "The website that showcases your art",
-    "subtitle": "Music, tour dates and fans in one place",
-    "overlay": 0.8
-  },
-  {
-    "slug": "vendre-sur-whatsapp-business-au-cameroun-le-guide",
-    "title": "Vendre sur WhatsApp Business au Cameroun",
-    "subtitle": "Catalogue, commandes et clients fidèles",
-    "overlay": 0.82
-  },
-  {
-    "slug": "selling-on-whatsapp-business-in-cameroon-the-guide",
-    "title": "Selling on WhatsApp Business in Cameroon",
-    "subtitle": "Catalogue, orders and loyal customers",
-    "overlay": 0.82
-  },
-  {
-    "slug": "mettre-la-prise-de-rendez-vous-en-ligne-sur-son-site",
-    "title": "La prise de rendez-vous en ligne sur votre site",
-    "subtitle": "Moins d'appels, moins de rendez-vous manqués",
-    "overlay": 0.8
-  },
-  {
-    "slug": "adding-online-appointment-booking-to-your-website",
-    "title": "Online appointment booking on your site",
-    "subtitle": "Fewer calls, fewer no-shows",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-un-cabinet-dentaire-au-cameroun",
+    "slug": "loi-de-finances-2027-cameroun-numerique-e-commerce",
     "lang": "fr",
-    "post_id": 2689,
-    "title": "UN SOURIRE QUI RASSURE",
-    "subtitle": "Le site web qui installe la confiance avant le premier rendez-vous"
-  },
-  {
-    "slug": "building-a-dental-clinic-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2690,
-    "title": "A SMILE THAT REASSURES",
-    "subtitle": "The website that builds trust before the first appointment"
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-clinique-veterinaire-au-cameroun",
-    "lang": "fr",
-    "post_id": 2691,
-    "title": "PRENDRE SOIN, EN LIGNE AUSSI",
-    "subtitle": "Le site web qui rassure chaque propriétaire d'animal"
-  },
-  {
-    "slug": "building-a-veterinary-clinic-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2692,
-    "title": "CARE THAT GOES ONLINE TOO",
-    "subtitle": "The website that reassures every pet owner"
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-boulangerie-patisserie-au-cameroun",
-    "lang": "fr",
-    "post_id": 2693,
-    "title": "DU FOUR À L'ÉCRAN",
-    "subtitle": "Le site web qui fait saliver avant la commande"
-  },
-  {
-    "slug": "building-a-bakery-and-pastry-shop-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2694,
-    "title": "FROM THE OVEN TO THE SCREEN",
-    "subtitle": "The website that makes customers crave before they order"
-  },
-  {
-    "slug": "creer-un-site-web-pour-un-cabinet-dexpert-comptable-au-cameroun",
-    "lang": "fr",
-    "post_id": 2695,
-    "title": "DES CHIFFRES EN ÉQUILIBRE",
-    "subtitle": "Le site web qui installe la crédibilité d'un cabinet comptable"
-  },
-  {
-    "slug": "building-an-accounting-firm-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2696,
-    "title": "NUMBERS IN BALANCE",
-    "subtitle": "The website that builds an accounting firm's credibility"
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-agence-de-securite-et-gardiennage-au-cameroun",
-    "lang": "fr",
-    "post_id": 2697,
-    "title": "LA CONFIANCE, PROTÉGÉE",
-    "subtitle": "Le site web qui rassure avant le premier contrat"
-  },
-  {
-    "slug": "building-a-security-and-guarding-company-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2698,
-    "title": "TRUST, PROTECTED",
-    "subtitle": "The website that reassures before the first contract"
-  },
-  {
-    "slug": "creer-un-site-web-pour-un-pressing-au-cameroun",
-    "lang": "fr",
-    "post_id": 2699,
-    "title": "UN PLI QUI NE TROMPE PAS",
-    "subtitle": "Le site web qui simplifie chaque enlèvement"
-  },
-  {
-    "slug": "building-a-dry-cleaning-business-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2700,
-    "title": "A CREASE THAT DOESN'T LIE",
-    "subtitle": "The website that simplifies every pickup"
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-agence-de-location-de-voitures-au-cameroun",
-    "lang": "fr",
-    "post_id": 2701,
-    "title": "LES CLÉS, À DISTANCE",
-    "subtitle": "Le site web qui permet de réserver avant d'atterrir"
-  },
-  {
-    "slug": "building-a-car-rental-agency-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2702,
-    "title": "THE KEYS, FROM AFAR",
-    "subtitle": "The website that lets you book before you land"
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-creche-ou-garderie-au-cameroun",
-    "lang": "fr",
-    "post_id": 2703,
-    "title": "GRANDIR EN CONFIANCE",
-    "subtitle": "Le site web qui rassure chaque parent"
-  },
-  {
-    "slug": "building-a-daycare-or-nursery-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2704,
-    "title": "GROWING WITH CONFIDENCE",
-    "subtitle": "The website that reassures every parent"
-  },
-  {
-    "slug": "avis-google-pour-son-entreprise-comment-en-obtenir-et-bien-les-gerer",
-    "lang": "fr",
-    "post_id": 2705,
-    "title": "CHAQUE ÉTOILE COMPTE",
-    "subtitle": "Comment transformer la satisfaction client en visibilité"
-  },
-  {
-    "slug": "google-reviews-for-your-business-how-to-get-them-and-manage-them-well",
-    "lang": "en",
-    "post_id": 2706,
-    "title": "EVERY STAR COUNTS",
-    "subtitle": "How to turn customer satisfaction into visibility"
-  },
-  {
-    "slug": "proteger-les-donnees-personnelles-sur-son-site-web-au-cameroun",
-    "lang": "fr",
-    "post_id": 2707,
-    "title": "VERROUILLER LA CONFIANCE",
-    "subtitle": "Ce que ton site doit protéger, dès le premier formulaire"
-  },
-  {
-    "slug": "protecting-personal-data-on-your-website-in-cameroon",
-    "lang": "en",
-    "post_id": 2708,
-    "title": "LOCKING IN TRUST",
-    "subtitle": "What your website must protect, starting with the first form"
-  },
-  {
-    "slug": "chatbot-sur-son-site-web-utile-ou-gadget-pour-une-pme",
-    "lang": "fr",
-    "post_id": 2709,
-    "title": "RÉPONDRE, MÊME LA NUIT",
-    "subtitle": "Ce qu'un chatbot apporte vraiment à ton site"
-  },
-  {
-    "slug": "website-chatbot-useful-tool-or-gadget-for-a-small-business",
-    "lang": "en",
-    "post_id": 2710,
-    "title": "ANSWERING, EVEN AT NIGHT",
-    "subtitle": "What a chatbot really brings to your website"
-  },
-  {
-    "slug": "creer-une-landing-page-efficace-la-methode-pas-a-pas",
-    "lang": "fr",
-    "post_id": 2711,
-    "title": "UN SEUL CHEMIN, UNE SEULE ACTION",
-    "subtitle": "La page qui transforme un visiteur en client"
-  },
-  {
-    "slug": "building-an-effective-landing-page-the-step-by-step-method",
-    "lang": "en",
-    "post_id": 2712,
-    "title": "ONE PATH, ONE ACTION",
-    "subtitle": "The page that turns a visitor into a customer"
-  },
-  {
-    "slug": "crm-pour-pme-centraliser-ses-clients-sans-usine-a-gaz",
-    "lang": "fr",
-    "post_id": 2713,
-    "title": "TOUT AU MÊME ENDROIT",
-    "subtitle": "Comment ne plus jamais perdre un client de vue"
-  },
-  {
-    "slug": "crm-for-small-business-centralizing-customers-without-the-bloat",
-    "lang": "en",
-    "post_id": 2714,
-    "title": "EVERYTHING IN ONE PLACE",
-    "subtitle": "How to never lose track of a customer again"
-  },
-  {
-    "slug": "linkedin-pour-entreprise-b2b-faut-il-vraiment-y-etre",
-    "lang": "fr",
-    "post_id": 2715,
-    "title": "LE RÉSEAU DES DÉCIDEURS",
-    "subtitle": "Pourquoi LinkedIn mérite sa place dans ta stratégie B2B"
-  },
-  {
-    "slug": "linkedin-for-b2b-business-should-you-really-be-there",
-    "lang": "en",
-    "post_id": 2716,
-    "title": "THE DECISION-MAKERS' NETWORK",
-    "subtitle": "Why LinkedIn deserves a place in your B2B strategy"
-  },
-  {
-    "slug": "black-friday-au-cameroun-preparer-sa-boutique-en-ligne",
-    "lang": "fr",
-    "post_id": 2921,
-    "title": "BLACK FRIDAY : PRÊT AVANT LES AUTRES",
-    "subtitle": "Préparer sa boutique en ligne en 3 semaines",
-    "overlay": 0.8
-  },
-  {
-    "slug": "black-friday-in-cameroon-prepare-your-online-store",
-    "lang": "en",
-    "post_id": 2923,
-    "title": "BLACK FRIDAY: READY BEFORE EVERYONE",
-    "subtitle": "Get your online store ready in 3 weeks",
-    "overlay": 0.8
-  },
-  {
-    "slug": "cahier-des-charges-dun-site-web-le-modele-simple",
-    "lang": "fr",
-    "post_id": 2924,
-    "title": "DÉCRIS TON SITE AVANT DE LE CONSTRUIRE",
-    "subtitle": "Le cahier des charges en 7 rubriques",
-    "overlay": 0.8
-  },
-  {
-    "slug": "website-requirements-document-a-simple-template",
-    "lang": "en",
-    "post_id": 2926,
-    "title": "DESCRIBE YOUR SITE BEFORE BUILDING IT",
-    "subtitle": "The requirements document in 7 sections",
-    "overlay": 0.8
-  },
-  {
-    "slug": "application-web-progressive-pwa-sans-play-store",
-    "lang": "fr",
-    "post_id": 2927,
-    "title": "TON SITE DEVIENT UNE APPLI",
-    "subtitle": "La PWA, sans passer par le Play Store",
-    "overlay": 0.8
-  },
-  {
-    "slug": "progressive-web-app-pwa-without-play-store",
-    "lang": "en",
-    "post_id": 2928,
-    "title": "YOUR SITE BECOMES AN APP",
-    "subtitle": "The PWA, with no Play Store needed",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-un-traiteur-et-organisateur-devenements-au-cameroun",
-    "lang": "fr",
-    "post_id": 2929,
-    "title": "DONNE ENVIE AVANT LE PREMIER PLAT",
-    "subtitle": "Le site web d'un traiteur et organisateur d'événements",
-    "overlay": 0.8
-  },
-  {
-    "slug": "building-a-website-for-a-caterer-and-event-planner-in-cameroon",
-    "lang": "en",
-    "post_id": 2930,
-    "title": "MAKE THEM HUNGRY BEFORE THE FIRST DISH",
-    "subtitle": "A website for a caterer and event planner",
-    "overlay": 0.8
-  },
-  {
-    "slug": "rediger-les-textes-de-son-site-web-la-methode-simple",
-    "lang": "fr",
-    "post_id": 2931,
-    "title": "DES MOTS QUI FONT AGIR",
-    "subtitle": "Rédiger les textes de son site web",
-    "overlay": 0.8
-  },
-  {
-    "slug": "how-to-write-your-website-text-a-simple-method",
-    "lang": "en",
-    "post_id": 2932,
-    "title": "WORDS THAT MAKE PEOPLE ACT",
-    "subtitle": "How to write your website text",
-    "overlay": 0.8
-  },
-  {
-    "slug": "publier-une-application-sur-google-play-et-lapp-store-le-guide",
-    "lang": "fr",
-    "post_id": 2933,
-    "title": "DE TON TÉLÉPHONE AUX STORES",
-    "subtitle": "Publier son appli sur Google Play et l'App Store",
-    "overlay": 0.8
-  },
-  {
-    "slug": "publishing-an-app-on-google-play-and-the-app-store-the-guide",
-    "lang": "en",
-    "post_id": 2934,
-    "title": "FROM YOUR PHONE TO THE STORES",
-    "subtitle": "Publishing your app on Google Play and the App Store",
-    "overlay": 0.8
-  },
-  {
-    "slug": "marketing-de-fin-dannee-le-plan-digital-dune-pme-au-cameroun",
-    "lang": "fr",
-    "post_id": 2935,
-    "title": "SIX SEMAINES POUR BRILLER",
-    "subtitle": "Le plan digital de fin d'année d'une PME",
-    "overlay": 0.8
-  },
-  {
-    "slug": "year-end-marketing-a-digital-plan-for-a-small-business-in-cameroon",
-    "lang": "en",
-    "post_id": 2936,
-    "title": "SIX WEEKS TO SHINE",
-    "subtitle": "A year-end digital plan for a small business",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-une-microfinance-ou-une-agence-dassurance-au-cameroun",
-    "lang": "fr",
-    "post_id": 2937,
-    "title": "LA CONFIANCE, ÇA SE MONTRE",
-    "subtitle": "Le site web d'une microfinance ou d'une assurance",
-    "overlay": 0.8
-  },
-  {
-    "slug": "building-a-website-for-a-microfinance-institution-or-insurance-agency-in-cameroon",
-    "lang": "en",
-    "post_id": 2938,
-    "title": "TRUST HAS TO BE SEEN",
-    "subtitle": "A website for a microfinance or insurance agency",
-    "overlay": 0.8
-  },
-  {
-    "slug": "changer-dhebergeur-web-sans-perdre-son-referencement",
-    "lang": "fr",
-    "post_id": 2939,
-    "title": "DÉMÉNAGER SANS TOUT CASSER",
-    "subtitle": "Changer d'hébergeur sans perdre son référencement",
-    "overlay": 0.8
-  },
-  {
-    "slug": "how-to-change-web-hosts-without-losing-your-rankings",
-    "lang": "en",
-    "post_id": 2940,
-    "title": "MOVE HOUSE WITHOUT BREAKING ANYTHING",
-    "subtitle": "Change web hosts without losing your rankings",
-    "overlay": 0.8
-  },
-  {
-    "slug": "developper-une-application-mobile-flutter-natif-ou-no-code",
-    "lang": "fr",
-    "post_id": 2941,
-    "title": "TROIS ROUTES VERS TON APPLI",
-    "subtitle": "Flutter, natif ou no-code : comment choisir",
-    "overlay": 0.8
-  },
-  {
-    "slug": "developing-a-mobile-app-flutter-native-or-no-code",
-    "lang": "en",
-    "post_id": 2942,
-    "title": "THREE ROADS TO YOUR APP",
-    "subtitle": "Flutter, native or no-code: how to choose",
-    "overlay": 0.8
-  },
-  {
-    "slug": "vendre-a-la-diaspora-depuis-le-cameroun-le-guide-de-la-boutique-en-ligne",
-    "lang": "fr",
-    "post_id": 2943,
-    "title": "D'UNE RIVE À L'AUTRE",
-    "subtitle": "Vendre à la diaspora depuis le Cameroun",
-    "overlay": 0.8
-  },
-  {
-    "slug": "selling-to-the-diaspora-from-cameroon-the-online-store-guide",
-    "lang": "en",
-    "post_id": 2944,
-    "title": "FROM ONE SHORE TO THE OTHER",
-    "subtitle": "Selling to the diaspora from Cameroon",
-    "overlay": 0.8
-  },
-  {
-    "slug": "marketing-dinfluence-au-cameroun-travailler-avec-des-influenceurs",
-    "lang": "fr",
-    "post_id": 2945,
-    "title": "PASSE LE MICRO AU BON VISAGE",
-    "subtitle": "Le marketing d'influence pour les PME",
-    "overlay": 0.8
-  },
-  {
-    "slug": "influencer-marketing-in-cameroon-working-with-influencers",
-    "lang": "en",
-    "post_id": 2947,
-    "title": "HAND THE MIC TO THE RIGHT FACE",
-    "subtitle": "Influencer marketing for small businesses",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-pour-un-photographe-ou-un-videaste-au-cameroun",
-    "lang": "fr",
-    "post_id": 2948,
-    "title": "TON PORTFOLIO MÉRITE SA GALERIE",
-    "subtitle": "Le site web d'un photographe ou d'un vidéaste",
-    "overlay": 0.8
-  },
-  {
-    "slug": "building-a-website-for-a-photographer-or-videographer-in-cameroon",
-    "lang": "en",
-    "post_id": 2949,
-    "title": "YOUR PORTFOLIO DESERVES ITS GALLERY",
-    "subtitle": "A website for a photographer or videographer",
-    "overlay": 0.8
-  },
-  {
-    "slug": "budget-marketing-digital-2027-combien-prevoir-pour-sa-pme",
-    "lang": "fr",
-    "post_id": 2950,
-    "title": "CHAQUE FRANC A SON POT",
-    "subtitle": "Préparer son budget marketing digital 2027",
-    "overlay": 0.8
-  },
-  {
-    "slug": "digital-marketing-budget-2027-how-much-to-plan-for-your-business",
-    "lang": "en",
-    "post_id": 2951,
-    "title": "EVERY COIN HAS ITS JAR",
-    "subtitle": "Plan your 2027 digital marketing budget",
-    "overlay": 0.8
-  },
-  {
-    "slug": "creer-un-site-web-sur-son-telephone",
-    "lang": "fr",
-    "post_id": 3037,
-    "title": "TON SITE, DANS TA POCHE",
-    "subtitle": "Créer un site web complet sans ordinateur",
+    "post_id": 3192,
+    "title": "CE QUE 2027 CHANGE",
+    "subtitle": "La loi de finances et ton business en ligne",
     "overlay": 0.55
   },
   {
-    "slug": "create-a-website-on-your-phone",
+    "slug": "cameroon-2027-finance-law-digital-e-commerce",
     "lang": "en",
-    "post_id": 3038,
-    "title": "YOUR SITE, IN YOUR POCKET",
-    "subtitle": "Building a full website without a computer",
+    "post_id": 3193,
+    "title": "WHAT 2027 CHANGES",
+    "subtitle": "The finance law and your online business",
     "overlay": 0.55
   },
   {
-    "slug": "template-site-web-choisir-et-personnaliser",
+    "slug": "timbre-1-pourcent-paiements-especes-100000-fcfa",
     "lang": "fr",
-    "post_id": 3039,
-    "title": "UN MODÈLE, TA SIGNATURE",
-    "subtitle": "Choisir et personnaliser un template qui te ressemble",
+    "post_id": 3194,
+    "title": "LE CASH COÛTE PLUS CHER",
+    "subtitle": "Pourquoi passer au paiement électronique dès maintenant",
     "overlay": 0.55
   },
   {
-    "slug": "website-template-how-to-choose-and-customize",
+    "slug": "1-percent-stamp-duty-cash-payments-cameroon",
     "lang": "en",
-    "post_id": 3040,
-    "title": "ONE TEMPLATE, YOUR SIGNATURE",
-    "subtitle": "Choosing and customizing a template that fits you",
+    "post_id": 3195,
+    "title": "CASH NOW COSTS MORE",
+    "subtitle": "Why switch to electronic payments now",
     "overlay": 0.55
   },
   {
-    "slug": "dark-web-donnees-entreprise-verifier-et-se-proteger",
+    "slug": "creer-un-logo-gratuit-pour-son-entreprise",
     "lang": "fr",
-    "post_id": 3041,
-    "title": "CE QUI DORT DANS L'OMBRE",
-    "subtitle": "Vérifier si les données de ton entreprise ont fuité",
+    "post_id": 3196,
+    "title": "TA MARQUE, EN UN SYMBOLE",
+    "subtitle": "Créer un logo gratuit qui tient la route",
     "overlay": 0.55
   },
   {
-    "slug": "dark-web-business-data-check-and-protect",
+    "slug": "create-a-free-logo-for-your-business",
     "lang": "en",
-    "post_id": 3042,
-    "title": "WHAT HIDES IN THE DARK",
-    "subtitle": "Checking whether your business data has leaked",
+    "post_id": 3197,
+    "title": "YOUR BRAND IN ONE SYMBOL",
+    "subtitle": "Creating a free logo that holds up",
     "overlay": 0.55
   },
   {
-    "slug": "creer-une-application-mobile-gratuitement",
+    "slug": "facturation-electronique-cameroun-pme",
     "lang": "fr",
-    "post_id": 3043,
-    "title": "UNE APPLI À ZÉRO FRANC ?",
-    "subtitle": "Ce qui est vraiment possible gratuitement",
+    "post_id": 3198,
+    "title": "LA FACTURE PASSE AU NUMÉRIQUE",
+    "subtitle": "Ce que ta PME doit savoir avant 2027",
     "overlay": 0.55
   },
   {
-    "slug": "create-a-mobile-app-for-free",
+    "slug": "electronic-invoicing-cameroon-small-business",
     "lang": "en",
-    "post_id": 3044,
-    "title": "AN APP FOR FREE?",
-    "subtitle": "What is really possible at no cost",
+    "post_id": 3199,
+    "title": "INVOICES GO DIGITAL",
+    "subtitle": "What your business needs to know for 2027",
     "overlay": 0.55
   },
   {
-    "slug": "site-web-gratuit-quand-passer-a-un-vrai-site",
+    "slug": "monetisation-facebook-tiktok-cameroun",
     "lang": "fr",
-    "post_id": 3045,
-    "title": "LE MOMENT DE GRANDIR",
-    "subtitle": "Les 7 signes qu'il faut passer à un vrai site",
+    "post_id": 3200,
+    "title": "LA PORTE EST FERMÉE ?",
+    "subtitle": "Gagner avec son audience depuis le Cameroun",
     "overlay": 0.55
   },
   {
-    "slug": "free-website-when-to-upgrade-to-a-real-site",
+    "slug": "facebook-tiktok-monetization-cameroon",
     "lang": "en",
-    "post_id": 3046,
-    "title": "TIME TO GROW",
-    "subtitle": "7 signs it's time for a real website",
+    "post_id": 3201,
+    "title": "THE GATE IS LOCKED?",
+    "subtitle": "Earning from your audience in Cameroon",
     "overlay": 0.55
   },
   {
-    "slug": "rediger-une-page-a-propos-qui-donne-confiance",
+    "slug": "messages-de-voeux-2027-pour-ses-clients",
     "lang": "fr",
-    "post_id": 3047,
-    "title": "QUI TU ES, CE QUI RASSURE",
-    "subtitle": "Écrire une page À propos qui donne confiance",
+    "post_id": 3202,
+    "title": "DES VŒUX QUI MARQUENT",
+    "subtitle": "Des modèles prêts à envoyer à tes clients",
     "overlay": 0.55
   },
   {
-    "slug": "writing-an-about-page-that-builds-trust",
+    "slug": "2027-new-year-messages-for-your-customers",
     "lang": "en",
-    "post_id": 3048,
-    "title": "WHO YOU ARE BUILDS TRUST",
-    "subtitle": "Writing an About page that reassures",
+    "post_id": 3203,
+    "title": "WISHES THAT STICK",
+    "subtitle": "Ready-to-send templates for your customers",
     "overlay": 0.55
   },
   {
-    "slug": "erreurs-de-debutant-creer-son-site-web",
+    "slug": "arnaques-en-ligne-cameroun-faux-site-faux-vendeur",
     "lang": "fr",
-    "post_id": 3049,
-    "title": "ÉVITER LES PIÈGES",
-    "subtitle": "Les 10 erreurs de débutant quand on crée son site",
+    "post_id": 3204,
+    "title": "DERRIÈRE LE MASQUE",
+    "subtitle": "Reconnaître un faux site ou un faux vendeur",
     "overlay": 0.55
   },
   {
-    "slug": "beginner-mistakes-creating-a-website",
+    "slug": "online-scams-cameroon-fake-site-fake-seller",
     "lang": "en",
-    "post_id": 3050,
-    "title": "DODGING THE TRAPS",
-    "subtitle": "10 beginner mistakes when creating a website",
+    "post_id": 3205,
+    "title": "BEHIND THE MASK",
+    "subtitle": "Spotting a fake website or a fake seller",
     "overlay": 0.55
   },
   {
-    "slug": "creer-un-site-web-pour-un-bar-lounge-ou-boite-de-nuit",
+    "slug": "creer-sa-fiche-google-business-profile",
     "lang": "fr",
-    "post_id": 3051,
-    "title": "LA FÊTE COMMENCE EN LIGNE",
-    "subtitle": "Le site web qui remplit tes soirées",
+    "post_id": 3206,
+    "title": "SUR LA CARTE, ENFIN",
+    "subtitle": "Créer sa fiche Google pas à pas",
     "overlay": 0.55
   },
   {
-    "slug": "building-a-website-for-a-bar-lounge-or-nightclub",
+    "slug": "create-your-google-business-profile",
     "lang": "en",
-    "post_id": 3052,
-    "title": "THE PARTY STARTS ONLINE",
-    "subtitle": "The website that fills your nights",
+    "post_id": 3207,
+    "title": "ON THE MAP AT LAST",
+    "subtitle": "Setting up your Google profile step by step",
     "overlay": 0.55
   },
   {
-    "slug": "confier-son-site-a-une-agence-au-cameroun-depuis-leurope",
+    "slug": "applications-gratuites-pour-gerer-son-business",
     "lang": "fr",
-    "post_id": 3053,
-    "title": "DE LOIN, EN TOUTE CONFIANCE",
-    "subtitle": "Confier son site au pays sans mauvaise surprise",
+    "post_id": 3208,
+    "title": "TON BUREAU DANS LA POCHE",
+    "subtitle": "10 applis gratuites pour gérer ton business",
     "overlay": 0.55
   },
   {
-    "slug": "hiring-a-web-agency-in-cameroon-from-europe",
+    "slug": "free-apps-to-run-your-business",
     "lang": "en",
-    "post_id": 3054,
-    "title": "FROM AFAR, WITH CONFIDENCE",
-    "subtitle": "Hiring a team back home without bad surprises",
+    "post_id": 3209,
+    "title": "YOUR OFFICE IN YOUR POCKET",
+    "subtitle": "10 free apps to run your business",
     "overlay": 0.55
   },
   {
-    "slug": "transformer-son-site-web-en-application-mobile",
+    "slug": "creer-un-qr-code-pour-son-entreprise",
     "lang": "fr",
-    "post_id": 3055,
-    "title": "DU SITE À L'APPLI",
-    "subtitle": "Les options pour transformer ton site, et leur prix",
+    "post_id": 3210,
+    "title": "UN SCAN, UN CLIENT",
+    "subtitle": "Menu, paiement, avis : le QR code qui travaille",
     "overlay": 0.55
   },
   {
-    "slug": "turning-your-website-into-a-mobile-app",
+    "slug": "create-a-qr-code-for-your-business",
     "lang": "en",
-    "post_id": 3056,
-    "title": "FROM SITE TO APP",
-    "subtitle": "Turning your site into an app, and the cost",
+    "post_id": 3211,
+    "title": "ONE SCAN, ONE CUSTOMER",
+    "subtitle": "Menu, payment, reviews: a QR code that works",
     "overlay": 0.55
   },
   {
-    "slug": "un-article-de-blog-cinq-publications-facebook",
+    "slug": "lancer-un-business-en-ligne-au-cameroun-en-2027",
     "lang": "fr",
-    "post_id": 3057,
-    "title": "UN ARTICLE, CINQ POSTS",
-    "subtitle": "Une semaine de contenu à partir d'un seul article",
+    "post_id": 3212,
+    "title": "2027, LE BON DÉPART",
+    "subtitle": "Des idées de business en ligne réalistes",
     "overlay": 0.55
   },
   {
-    "slug": "one-blog-post-five-facebook-posts",
+    "slug": "starting-an-online-business-in-cameroon-in-2027",
     "lang": "en",
-    "post_id": 3058,
-    "title": "ONE ARTICLE, FIVE POSTS",
-    "subtitle": "A week of content from a single article",
+    "post_id": 3213,
+    "title": "2027, THE RIGHT START",
+    "subtitle": "Realistic online business ideas",
     "overlay": 0.55
   },
   {
-    "slug": "audit-de-fin-dannee-verifier-son-site-web-en-10-points",
+    "slug": "creer-une-entreprise-au-cameroun-depuis-leurope",
     "lang": "fr",
-    "post_id": 3059,
-    "title": "LE BILAN AVANT 2027",
-    "subtitle": "Vérifier son site web en 10 points",
+    "post_id": 3214,
+    "title": "ENTREPRENDRE AU PAYS, DE LOIN",
+    "subtitle": "Créer son entreprise au Cameroun depuis l'Europe",
     "overlay": 0.55
   },
   {
-    "slug": "year-end-website-audit-10-point-check",
+    "slug": "starting-a-company-in-cameroon-from-europe",
     "lang": "en",
-    "post_id": 3060,
-    "title": "THE CHECK BEFORE 2027",
-    "subtitle": "Auditing your website in 10 points",
+    "post_id": 3215,
+    "title": "BUILDING BACK HOME, FROM AFAR",
+    "subtitle": "Starting a company in Cameroon from Europe",
     "overlay": 0.55
   },
   {
-    "slug": "creer-un-site-web-pour-un-laboratoire-danalyses-medicales",
+    "slug": "chatgpt-pour-son-entreprise-30-prompts",
     "lang": "fr",
-    "post_id": 3062,
-    "title": "DES RÉSULTATS QUI RASSURENT",
-    "subtitle": "Le site web d'un laboratoire d'analyses",
+    "post_id": 3216,
+    "title": "LES BONNES QUESTIONS",
+    "subtitle": "30 prompts ChatGPT prêts à l'emploi",
     "overlay": 0.55
   },
   {
-    "slug": "building-a-medical-laboratory-website",
+    "slug": "chatgpt-for-your-business-30-prompts",
     "lang": "en",
-    "post_id": 3063,
-    "title": "RESULTS THAT REASSURE",
-    "subtitle": "The website of a medical laboratory",
+    "post_id": 3217,
+    "title": "ASK THE RIGHT WAY",
+    "subtitle": "30 ready-to-use ChatGPT prompts",
     "overlay": 0.55
   },
   {
-    "slug": "nouvelle-annee-nouveau-site-preparer-son-projet-web",
+    "slug": "photos-produits-avec-un-smartphone",
     "lang": "fr",
-    "post_id": 3064,
-    "title": "2027 COMMENCE MAINTENANT",
-    "subtitle": "Préparer en décembre, lancer en janvier",
+    "post_id": 3218,
+    "title": "DES PHOTOS QUI FONT VENDRE",
+    "subtitle": "La méthode simple, juste avec ton téléphone",
     "overlay": 0.55
   },
   {
-    "slug": "new-year-new-website-plan-your-project",
+    "slug": "product-photos-with-a-smartphone",
     "lang": "en",
-    "post_id": 3065,
-    "title": "2027 STARTS NOW",
-    "subtitle": "Plan in December, launch in January",
-    "overlay": 0.55
-  },
-  {
-    "slug": "meilleure-agence-web-cameroun",
-    "lang": "fr",
-    "post_id": 3136,
-    "title": "BIEN CHOISIR SON AGENCE",
-    "subtitle": "Les 8 critères qui font la différence",
-    "overlay": 0.55
-  },
-  {
-    "slug": "best-web-agency-cameroon",
-    "lang": "en",
-    "post_id": 3137,
-    "title": "CHOOSING THE RIGHT AGENCY",
-    "subtitle": "The 8 criteria that make the difference",
-    "overlay": 0.55
-  },
-  {
-    "slug": "meilleure-agence-seo-cameroun",
-    "lang": "fr",
-    "post_id": 3138,
-    "title": "MONTER SUR GOOGLE, SANS PIÈGE",
-    "subtitle": "Choisir une agence SEO sérieuse",
-    "overlay": 0.55
-  },
-  {
-    "slug": "best-seo-agency-cameroon",
-    "lang": "en",
-    "post_id": 3139,
-    "title": "CLIMBING GOOGLE, NO TRAPS",
-    "subtitle": "Choosing a reliable SEO agency",
-    "overlay": 0.55
-  },
-  {
-    "slug": "utiliser-ia-pour-son-entreprise",
-    "lang": "fr",
-    "post_id": 2629,
-    "title": "UTILISER L'IA POUR SON BUSINESS",
-    "subtitle": "7 façons concrètes",
-    "overlay": 0.55
-  },
-  {
-    "slug": "using-ai-for-your-business",
-    "lang": "en",
-    "post_id": 2630,
-    "title": "USING AI FOR YOUR BUSINESS",
-    "subtitle": "7 concrete ways",
+    "post_id": 3219,
+    "title": "PHOTOS THAT SELL",
+    "subtitle": "The simple method, with just your phone",
     "overlay": 0.55
   }
 ]
